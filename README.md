@@ -1,4 +1,4 @@
-# ∞ ☬ DevRehannaLP ☬ ∞
+# ∞ 🛡 DevRehannaLP 🛡 ∞
 
 ```bash
 $ whoami
@@ -122,4 +122,4 @@ If you're building something that matters — I'd love to be part of it.
 
 ---
 
-∞ ☬ DevRehannaLP ☬ | DevSecOps ∞ 2026 ∞ ☬ DevRehannaLP ☬ ∞
+∞ 🛡DevRehannaLP 🛡| Linux System Administator 🛡 ∞

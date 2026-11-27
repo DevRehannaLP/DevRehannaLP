@@ -1,4 +1,4 @@
-# ∞ 🛡 DevRehannaLP 🛡 ∞
+# ∞ 🛡 DevRehannaLP 🛡 | Linux System Administator ∞
 
 ```bash
 $ whoami
